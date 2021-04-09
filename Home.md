@@ -56,3 +56,17 @@ luego configurar en appsettings.json
   },
   
 
+
+-------------
+Configuración de CORS 
+---------
+permite acceder a la api.
+
+en  startup.cs -> ConfigureServices
+
+  services.AddCors();
+
+en startup.cs -> Configure
+
+  app.UseCors(a => a.AllowAnyHeader().AllowAnyMethod().AllowAnyOrigin());
+
