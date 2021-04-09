@@ -11,4 +11,7 @@ agregar en startup.cs
          services.AddIdentity<IdentityUser, IdentityRole>()
                 .AddDefaultTokenProviders()
                 .AddEntityFrameworkStores<ApplicationDbContext>();
+----------
+Agregrar en Packages manager console el siguiente comando para genera la tablas identity
+PM> add-migration AddIdentity
 
