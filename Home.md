@@ -37,3 +37,22 @@ luego en  startup.cs -> ConfigureServices
 luego en startup.cs -> Configure
 
  app.UseAuthentication();
+
+-------------
+Azure Translator
+---------
+1.   Ir a Azure.
+2.   Seleccionar crear recurso.
+3.   Escribir translator y seleccionar crear.
+4.   Una ves creado el recuso lo seleccionas (abre) y da click en "Keys and Endpoint"
+5.   Copiar una de las claves
+
+luego configurar en appsettings.json
+
+  "Translator": {
+    "url": "https://api.cognitive.microsofttranslator.com/translate?api-version=3.0&to=es",
+    "key": "Ocp-Apim-Subscription-Key",
+    "value": "175cb23ac5634a0d8d0649866e5f56d3"
+  },
+  
+
