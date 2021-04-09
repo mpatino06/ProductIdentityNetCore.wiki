@@ -6,8 +6,9 @@ Libreria:
 
  PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="5.0.4" * 
 
-agregar en startup
+agregar en startup.cs
 
-          `  services.AddIdentity<IdentityUser, IdentityRole>()`
-                `.AddDefaultTokenProviders()`
-                `.AddEntityFrameworkStores<ApplicationDbContext>();`
+         services.AddIdentity<IdentityUser, IdentityRole>()
+                .AddDefaultTokenProviders()
+                .AddEntityFrameworkStores<ApplicationDbContext>();
+
