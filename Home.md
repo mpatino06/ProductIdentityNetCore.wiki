@@ -19,3 +19,17 @@ luego
 PM> update database
 
 -------------
+JWT
+---------
+agregar packages Microsoft.AspNetCore.Authentication.JwtBearer
+
+luego en  startup.cs
+
+ services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
+                .AddJwtBearer(option => option.TokenValidationParameters = new TokenValidationParameters
+                {
+                    ValidateIssuerSigningKey = true,
+                    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(Configuration["JWT:key"])),
+                    ValidateIssuer = false,
+                    ValidateAudience = false
+                });
