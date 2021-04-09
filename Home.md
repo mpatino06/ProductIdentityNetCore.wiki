@@ -15,3 +15,7 @@ agregar en startup.cs
 Agregrar en Packages manager console el siguiente comando para genera la tablas identity
 PM> add-migration AddIdentity
 
+luego
+PM> update database
+
+-------------
