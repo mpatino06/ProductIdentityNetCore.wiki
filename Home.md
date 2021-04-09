@@ -6,7 +6,7 @@ Libreria:
 
  PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="5.0.4" * 
 
-agregar en startup.cs
+agregar en startup.cs -> ConfigureServices
 
          services.AddIdentity<IdentityUser, IdentityRole>()
                 .AddDefaultTokenProviders()
@@ -23,7 +23,7 @@ JWT
 ---------
 agregar packages Microsoft.AspNetCore.Authentication.JwtBearer
 
-luego en  startup.cs
+luego en  startup.cs -> ConfigureServices
 
  services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
                 .AddJwtBearer(option => option.TokenValidationParameters = new TokenValidationParameters
@@ -33,3 +33,7 @@ luego en  startup.cs
                     ValidateIssuer = false,
                     ValidateAudience = false
                 });
+
+luego en startup.cs -> Configure
+
+ app.UseAuthentication();
